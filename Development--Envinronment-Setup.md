@@ -1,5 +1,3 @@
-# Development Envinronment Setup
-
 ## Docker
 
 ### New to Docker?
