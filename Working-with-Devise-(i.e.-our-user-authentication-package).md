@@ -1,4 +1,4 @@
-## How to Control User Privileges with Devise
+## How to Control General User Privileges with Devise
 
 
 <% if user_signed_in? %>
