@@ -9,8 +9,8 @@ rake db:migrate
 
 ## View 
 
-### An example of how to add a field with a new table column as a field
-#### It may be helpful to look into how to create form fields with ERB (embedded ruby). 
+#### An example of how to add a field with a new table column as a field
+##### It may be helpful to look into how to create form fields with HTML.ERB (embedded ruby). 
 ```
 <div class="field">
     <%= f.label :user_name %><br />
@@ -21,7 +21,7 @@ rake db:migrate
 ## Controller 
 
 #### Go to the project's parent controller (controllers/application_controller.rb)
-#### Make sure you add the new form field, table column, object key as a param that is accepted when creating or updating an object 
+#### Make sure you add the new param (i.e. form field, table column, object key) to ensure that it's accepted when the application is requested to create or update an object 
 ```
 def configure_permitted_parameters
 	  devise_parameter_sanitizer.permit(:sign_up) do |user_params|
