@@ -15,7 +15,7 @@ rake db:migrate
 <div class="field">
     <%= f.label :user_name %><br />
     <%= f.text_field :user_name, autofocus: true, autocomplete:"user_name" %>
-  </div>
+</div>
 ```
 
 ## Controller 
@@ -28,5 +28,6 @@ def configure_permitted_parameters
 	    user_params.permit(:user_name, :first_name, :last_name, :email, :profile_photo, :interests, :password)
 	  end
 	  devise_parameter_sanitizer.permit(:account_update, keys: [:user_name, :first_name, :last_name, :email, :profile_photo, :interests, :password])
-	end 	
+          end 
+end	
 ```
