@@ -21,7 +21,7 @@ rake db:migrate
 ## Controller 
 
 #### Go to the project's parent controller (controllers/application_controller.rb)
-#### Make sure you add the new param (i.e. form field, table column, object key) to ensure that it's accepted when the application is requested to create or update an object 
+#### Make sure to permit the new param (i.e. form field, table column, object key) to ensure that it's accepted when the application is requested to create or update an object 
 ```
 def configure_permitted_parameters
 	  devise_parameter_sanitizer.permit(:sign_up) do |user_params|
