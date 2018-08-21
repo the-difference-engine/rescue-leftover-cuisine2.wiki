@@ -14,7 +14,7 @@
 ```
 <% user_session %>
 
-<h1><%= current_user.last_name %></h1>
+<h1><%= current_user.[object_key] %></h1>
 
 ```
 ### Rendering the current user's profile data 
