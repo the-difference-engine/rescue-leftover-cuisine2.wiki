@@ -6,8 +6,8 @@
 
 ```
 development:
-  SENDMAIL_USERNAME: 'YourAccount@gmail.com'
-  SENDMAIL_PASSWORD: 'YourPassword'
+  SENDMAIL_USERNAME: 'rlc.recipies@gmail.com'
+  SENDMAIL_PASSWORD: 'xxxxxxxxxx'
   DEVISE_SECRET_KEY: '000000000000000000.......'
 ```
 
