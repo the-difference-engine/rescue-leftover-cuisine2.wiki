@@ -15,7 +15,7 @@ development:
 
 1. Go to the ```config``` folder and ```environments```
 
-2. Inside ```development.rb``` your action mailer settings should be as follows:
+2. Inside the file ```development.rb``` your action mailer settings should be as follows:
 
 ```
 config.action_mailer.smtp_settings = {
