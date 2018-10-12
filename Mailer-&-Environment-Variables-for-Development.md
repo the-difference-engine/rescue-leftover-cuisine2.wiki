@@ -28,8 +28,3 @@ config.action_mailer.smtp_settings = {
     enable_starttls_auto: true
   }
 ```
-## Still Not Working?
-
-#### It could be your gmail security settings. 
-
-Go to https://myaccount.google.com/lesssecureapps?pli=1 to allow less secure apps
