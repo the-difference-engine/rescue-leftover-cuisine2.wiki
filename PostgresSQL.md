@@ -1,6 +1,6 @@
 * ###  List contents of table use command Tablename.all in the rails console
     ex. User.all will display all of the rows for the User table
-    docker-compose exec web rails console
+  ### docker-compose exec web rails console
       Running via Spring preloader in process 172
       Loading development environment (Rails 5.2.2)
   ###  irb(main):001:0> User.all
