@@ -1,4 +1,4 @@
-# - List contents of table Table.all
+* # - List contents of table use command Table.all in the rails console
 ex. User.all for the User table
 docker-compose exec web rails console
 Running via Spring preloader in process 172
