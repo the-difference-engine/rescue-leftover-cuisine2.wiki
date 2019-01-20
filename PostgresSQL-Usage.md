@@ -9,10 +9,15 @@
 
 * ### List columns of table
   ### irb(main):004:0> User.new
-'=> #<User id: nil, email: "", created_at: nil, updated_at: nil, username: nil, first_name: nil, last_name: nil, profile_photo: nil, interests: nil, is_admin: false>'
+  => #<User id: nil, email: "", created_at: nil, updated_at: nil, username: nil, first_name: nil, last_name: nil, profile_photo: nil, interests: nil, is_admin: false>
 
 * ### Display number of rows in table
   ### irb(main):006:0> User.count
    (0.6ms)  SELECT COUNT(*) FROM "users"
 => 2
+
+* ### Display row with specific userid
+  ### irb(main):008:0> User.find(2)
+  User Load (0.3ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", 2], ["LIMIT", 1]]
+=> #<User id: 2, email: "joe@domain.com", created_at: "2019-01-20 09:34:41", updated_at: "2018-01-20 09:34:41", username: "Joe@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>
 
