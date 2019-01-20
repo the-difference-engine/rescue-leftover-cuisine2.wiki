@@ -1,4 +1,5 @@
-  ### **docker-compose exec web rails console** will start the rails console
+  ### **docker-compose exec web rails console**
+  'will start the rails console'
 * ###  List contents of table use command Tablename.all in the rails console
     ex. User.all in rails console will display all of the rows for the User table
   ###  irb(main):001:0> User.all
@@ -10,4 +11,8 @@
   ### irb(main):004:0> User.new
 '=> #<User id: nil, email: "", created_at: nil, updated_at: nil, username: nil, first_name: nil, last_name: nil, profile_photo: nil, interests: nil, is_admin: false>'
 
+* ### Display number of rows in table
+  ### irb(main):006:0> User.count
+   (0.6ms)  SELECT COUNT(*) FROM "users"
+=> 2
 
