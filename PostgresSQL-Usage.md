@@ -25,7 +25,7 @@
 * ### Display row with specific userid
   _irb(main):008:0>_ **User.find(2)**
 
-  _User Load(0.3ms)_  _SELECT  "users".* FROM "users" WHERE "users"."id" = $1 LIMIT $2  [["id", 2], ["LIMIT", 1]]_
+  _User Load(0.3ms)_  _SELECT  "users".* FROM "users" WHERE "users"."id" = $1_
 
-  => #<User id: 2, email: "joe@domain.com", created_at: "2019-01-20 09:34:41", updated_at: "2018-01-20 09:34:41", username: "Joe@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>
+`  => #<User id: 2, email: "joe@domain.com", created_at: "2019-01-20 09:34:41", updated_at: "2018-01-20 09:34:41", username: "Joe@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>`
 
