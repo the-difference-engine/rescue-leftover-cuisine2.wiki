@@ -6,7 +6,7 @@
 
   _irb(main):001:0>_  **User.all**
 
-_output below:_
+  _output below:_
 
   _User Load (1.3ms)  SELECT  "users".* FROM "users" LIMIT_
 
@@ -16,7 +16,7 @@ _output below:_
 * ### List columns of table
   _irb(main):004:0>_  **User.new**
 
-_output below:_
+  _output below:_
 
    => #<User id: nil, email: "", created_at: nil, updated_at: nil, username: nil, first_name: nil, last_name: nil, profile_photo: nil, interests: nil, is_admin: false>
 
@@ -24,17 +24,17 @@ _output below:_
 
   _irb(main):006:0>_ **User.count**
 
-_output below:_
+  _output below:_
 
    _(0.6ms)_ _SELECT COUNT(*) FROM "users"_
 
-    => 2
+   => 2
 
 * ### Display row with specific userid
 
   _irb(main):006:0>_ **User.find(2)**
 
-_output below:_
+  _output below:_
 
   _User Load(0.3ms)_  _SELECT  "users".* FROM "users" WHERE "users"."id" = $1_
 
