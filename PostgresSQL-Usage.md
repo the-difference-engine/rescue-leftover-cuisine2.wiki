@@ -1,5 +1,5 @@
 * ### Start the rails console
-  ### **docker-compose exec web rails console**
+  **docker-compose exec web rails console**
  
 * ###  List contents of table use command Tablename.all in the rails console
     ex. User.all in rails console will display all of the rows for the User table
