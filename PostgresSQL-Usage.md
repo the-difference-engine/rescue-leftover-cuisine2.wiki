@@ -4,7 +4,7 @@
 * ###  List contents of table use command Tablename.all in the rails console
     ex. User.all in rails console will display all of the rows for the User table
 
-  `_irb(main):001:0>_  **User.all**`
+  _irb(main):001:0>_  `**User.all**`
 
   **User Load (1.3ms)  SELECT  "users".* FROM "users" LIMIT**
 
