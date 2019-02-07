@@ -4,8 +4,8 @@
     ex. User.all in rails console will display all of the rows for the User table
   ###  irb(main):001:0> User.all
   ###  User Load (1.3ms)  SELECT  "users".* FROM "users" LIMIT
-_  => #<ActiveRecord::Relation #<User id: 1, email: "joe@domain.com", created_at: "2019-01-20 09:34:41", updated_at: "2018-01-20 09:34:41", username: "Joe@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>,_
- _#<User id: 2, email: "bob@domain.com", created_at: "2018-04-27 09:34:41", updated_at: "2018-04-27 09:34:41", username: "Bob@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>_
+  => #<ActiveRecord::Relation #<User id: 1, email: "joe@domain.com", created_at: "2019-01-20 09:34:41", updated_at: "2018-01-20 09:34:41", username: "Joe@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>,_
+ #<User id: 2, email: "bob@domain.com", created_at: "2018-04-27 09:34:41", updated_at: "2018-04-27 09:34:41", username: "Bob@RLC", first_name: "Bob", last_name: "Domain", profile_photo: nil, interests: nil, is_admin: false>_
 
 * ### List columns of table
   ### irb(main):004:0> User.new
