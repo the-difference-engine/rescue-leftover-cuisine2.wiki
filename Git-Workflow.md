@@ -21,7 +21,7 @@ Pull in the latest changes from staging. There are two ways to do this:
 
 1. `git pull origin staging` from your branch. This will `git fetch` the latest changes from staging, then attempt to `git merge` them into your branch.
 
-2. 
+2. Rebase:
 ```sh
 # commit or stash any changes first
 
