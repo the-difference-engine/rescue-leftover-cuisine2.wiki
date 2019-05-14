@@ -1,0 +1,1 @@
+Passwords must contain 6 characters or more. There are no capitalization or special symbol requirements. 
